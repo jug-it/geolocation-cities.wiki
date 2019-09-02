@@ -4,9 +4,7 @@
 Дата: 01-09-2019		
 
 Разработка:
-Павленко Александр		https://jugit.wordpress.com/
-Пухлов Дмитрий		dmitri.poukhlov@gmail.com
-Савчук Роман		telegram: @wassmor_21
+Павленко Александр (https://jugit.wordpress.com/), Пухлов Дмитрий (dmitri.poukhlov@gmail.com), Савчук Роман (telegram: @wassmor_21).
 
 
 Описание полей БД:		
