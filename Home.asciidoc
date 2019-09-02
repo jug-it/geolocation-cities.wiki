@@ -3,9 +3,10 @@
 Количество населенных пунктов: 21088		
 Дата: 01-09-2019		
 
-Разработка: Павленко Александр		https://jugit.wordpress.com/
-            Пухлов Дмитрий		dmitri.poukhlov@gmail.com
-            Савчук Роман		telegram: @wassmor_21
+Разработка:
+Павленко Александр		https://jugit.wordpress.com/
+Пухлов Дмитрий		dmitri.poukhlov@gmail.com
+Савчук Роман		telegram: @wassmor_21
 
 
 Описание полей БД:		
